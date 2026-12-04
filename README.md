@@ -182,6 +182,7 @@ This is a curated list of tools, resources, and services supporting the Digital 
 - [Jupyter Notebooks for Digital Humanities](https://github.com/quinnanya/dh-jupyter/blob/master/README.md) - A diverse range of Jupyter notebooks, comprising research materials, course content, Python tutorials, and specific analysis tools.
 - [Missing Semester](https://missing.csail.mit.edu/) - Useful tools that are not taught in class.
 - [New Languages for NLP](https://new-languages-for-nlp.github.io/course-materials/intro.html) - Learn how to annotate linguistic data and train statistical language models using cutting-edge natural language processing (NLP) tools.
+- [Reading an Archived Expo '98 Roster](https://h1dr4.dev/cases/read?type=dossier&id=eda3ada0-effb-4816-8e26-3d3b7aab8f19&tip=818) - Illustrated exercise in tracing an archived roster and its flag image across three Arquivo.pt captures. [Portuguese companion with inline figures](https://github.com/nativ3ai/H1DR4/blob/main/examples/expo98-arquivo-pt.md). Contains a Bellingcat challenge solution.
 - [The Programming Historian](https://programminghistorian.org/) - Novice-friendly, peer-reviewed tutorials that help humanists learn a wide range of digital tools, techniques, and workflows to facilitate research and teaching.
 
 ## Visualization
